@@ -1,0 +1,2 @@
+-keep class com.custom.linuxlauncher.X11SurfaceView { *; }
+-keepclassmembers class com.custom.linuxlauncher.X11SurfaceView { native <methods>; }

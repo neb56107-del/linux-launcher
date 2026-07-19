@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#000000">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp" android:background="#1A1A2E">
+        <Button android:id="@+id/btn_start" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Start Linux" android:textColor="#FFFFFF" android:backgroundTint="#0F3460" />
+        <Button android:id="@+id/btn_stop" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:layout_marginEnd="8dp" android:text="Stop Linux" android:textColor="#FFFFFF" android:backgroundTint="#E94560" android:enabled="false" />
+        <TextView android:id="@+id/text_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Status: IDLE" android:textSize="12sp" android:textColor="#A0A0A0" android:maxLines="1" />
+    </LinearLayout>
+    <com.custom.linuxlauncher.X11SurfaceView android:id="@+id/x11_surface_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
