@@ -26,7 +26,7 @@ android {
     kotlinOptions { jvmTarget = "17" }
     externalNativeBuild { cmake { path = file("src/main/cpp/CMakeLists.txt"); version = "3.22.1" } }
     packaging { resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" }; jniLibs { useLegacyPackaging = true } }
-    aaptOptions { noCompress += listOf("bin/proot-arm32", "bin/virgl_server-arm32", "bin/Xwayland-arm32", "rootfs.tar.gz") }
+    androidResources { noCompress += listOf("bin/proot-arm32", "bin/virgl_server-arm32", "bin/Xwayland-arm32", "rootfs.tar.gz") }
     lint { abortOnError = false; checkReleaseBuilds = false }
 }
 dependencies {
